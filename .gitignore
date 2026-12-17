@@ -1,0 +1,20 @@
+# .NET
+backend/**/bin/
+backend/**/obj/
+*.user
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+npm-debug.log*
+
+# Editor / OS
+.vs/
+.vscode/
+*.swp
+.DS_Store
+
+# Secrets - never commit real connection strings, keys, or credentials.
+# Local dev secrets live in `dotnet user-secrets` (outside this repo), not in appsettings files.
+appsettings.*.local.json
